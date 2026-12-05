@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 26,28 16,22 6,28' fill='%23ffd94d'/%3E%3C/svg%3E">
+<title>Starfall Survey — chart the Meridian Sector</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #050914;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 1280 / 720));
+    height: min(100vh, calc(100vw * 720 / 1280));
+    background: #050914;
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module">
+  import { startGame } from './src/main.js';
+  const canvas = document.getElementById('game');
+  startGame(canvas);
+</script>
+</body>
+</html>
